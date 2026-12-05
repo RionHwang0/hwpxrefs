@@ -3,7 +3,7 @@
 Give a Korean document agent a citation that resolves back to the exact HWPX table cell. Coordinates inside a merged cell resolve to its original top-left cell. The SHA-256 fingerprint ties each citation to the exact document bytes.
 
 ```sh
-pip install hwpxrefs
+pip install https://github.com/RionHwang0/hwpxrefs/releases/download/v0.1.0/hwpxrefs-0.1.0-py3-none-any.whl
 hwpxrefs report.hwpx --find '예산'
 hwpxrefs report.hwpx --cell 0 1 2 3
 ```
