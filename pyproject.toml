@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hwpxrefs"
+version = "0.1.0"
+description = "Trace HWPX table values to versioned source cells, including merged and nested tables."
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Rion Hwang"}]
+dependencies = ["defusedxml>=0.7"]
+
+[project.scripts]
+hwpxrefs = "hwpxrefs.cli:main"
+
+[project.urls]
+Repository = "https://github.com/RionHwang0/hwpxrefs"
+Issues = "https://github.com/RionHwang0/hwpxrefs/issues"
