@@ -30,3 +30,11 @@ git clone https://github.com/RionHwang0/hwp-parser-bench
 git -C hwp-parser-bench checkout 9ca96c43300b2eb05b421ee18e2fc2ce0bcfc552
 python benchmarks/check_cells.py hwp-parser-bench/corpus/synthetic
 ```
+
+## Coordinates in government documents
+
+Five public Korean government HWPX documents contain 14 sampled source cells covering 30 grid positions, including merged headers, vertically split text, and two separately numbered nested tables. The check passed at every sampled position with version 0.1.0. Labels were transcribed from the source HWPX XML separately from the parser. Text comparison removes whitespace introduced by line breaks. The [fixture manifest](benchmarks/public_cells.json) includes the source URL, SHA-256 and expected coordinates for each file. To repeat, save the five downloads with the manifest filenames in one directory and run:
+
+```sh
+python benchmarks/check_public.py path/to/files
+```
